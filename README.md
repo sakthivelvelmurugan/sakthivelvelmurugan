@@ -1,255 +1,147 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:BD93F9,50:FF79C6,100:8BE9FD&text=SAKTHIVEL%20V&fontColor=FFFFFF&fontSize=56&fontAlign=50&fontAlignY=35&stroke=BD93F9&strokeWidth=2&animation=fadeIn&desc=Java%20and%20Spring%20Boot%20Developer%20%7C%20AI-Integrated%20App%20Builder%20%7C%201300%2B%20DSA%20Problems%20Solved&descAlign=50&descAlignY=60&descSize=17" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=SAKTHIVEL%20V&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Java%20%7C%20Spring%20Boot%20%7C%20Rust%20%7C%20DSA&amp;descAlignY=62&amp;descSize=19&amp;animation=twinkling" width="100%" alt="Sakthivel V — Java and Spring Boot developer, Rust learner, and DSA practitioner" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=21&duration=2800&pause=900&color=FF79C6&center=true&vCenter=true&width=700&lines=Building+backends+that+actually+scale;Spring+Boot+%2B+AI+%3D+CommentBox+API;1%2C300%2B+DSA+problems+and+counting;Shipped+an+AI+integrated+app+during+my+Litz+Tech+internship" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=800&amp;color=00D2FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Welcome+to+my+GitHub+profile%21;Java+%26+Spring+Boot+developer;Building+AI-integrated+developer+tools;1300%2B+DSA+problems+solved;Always+learning.+Always+building." alt="Animated introduction: Java and Spring Boot developer, AI-integrated tools, 1,300+ DSA problems, always learning" />
 
-<br/>
+<p>
+<a href="https://www.linkedin.com/in/sakthivelvelmurugan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Sakthivel on LinkedIn" /></a>
+<a href="mailto:kit24.28bcb044@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Sakthivel" /></a>
+<a href="https://codolio.com/profile/kit28csbs044"><img src="https://img.shields.io/badge/Codolio-DSA%20profile-3A47D5?style=for-the-badge" alt="View Sakthivel's Codolio profile" /></a>
+<img src="https://img.shields.io/badge/Open%20to-Internships-3ECF8E?style=for-the-badge" alt="Open to internship opportunities" />
+<img src="https://komarev.com/ghpvc/?username=sakthivelvelmurugan&amp;style=for-the-badge&amp;color=7F00FF&amp;label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-<a href="https://www.linkedin.com/in/sakthivelvelmurugan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:kit24.28bcb044@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://codolio.com/profile/kit28csbs044"><img src="https://img.shields.io/badge/Codolio-Track%20Record-8BE9FD?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Internships-50FA7B?style=for-the-badge" />
-<br/>
-<img src="https://komarev.com/ghpvc/?username=sakthivelvelmurugan&color=BD93F9&style=for-the-badge&label=Profile+Views" />
-
-</div>
-
-<br/>
-
-## 🧭 About Me
-
-```java
-public class Sakthivel {
-    private String  role       = "B.Tech CSBS Student @ KIT | Class of 2028";
-    private double  cgpa       = 8.30;
-    private int     dsaSolved  = 1300;          // and climbing
-    private String  lastShipped = " AI app @ Litz Tech India internship";
-
-    public String currentMission() {
-        return "Turning LLM APIs into developer productivity tools.";
-    }
-}
-```
-
-I am a Computer Science & Business Systems student who likes shipping things that actually run in production, not just toy repos. I recently wrapped up a Software Engineering internship at Litz Tech India, where I built and deployed AI-powered tools end to end — backend, containerization, cloud deploy, the whole pipeline. When I am not doing that, I am deep in a Codeforces or LeetCode tab, or teaching myself Rust one compiler error at a time.
-
-<br/>
-
-## 💼 Experience
-
-<table>
-<tr>
-<td width="160" valign="top"><b>May – Jun 2026</b><br/><sub>Coimbatore, India</sub></td>
-<td>
-
-**Software Engineering Intern · Litz Tech India Pvt. Ltd.**
-
-Owned a AI-integrated applications end to end — design, build, containerize, and deploy — not just local prototypes.
-
-- 🧩 **CommentBox API** — reactive Spring Boot service that calls an LLM to auto-generate code documentation across Java, Python, and C++; shipped to **Railway** (backend) + **Vercel** (frontend) via **Docker**
-- 
-requirements
-
-<img src="https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,rust,cpp,c,js,html,css,mysql,docker,git,github,vscode&theme=dark" />
-</div>
-
-<br/>
-
-<div align="center">
-
-| Category | Stack | Proficiency |
-|:---|:---|:---:|
-| ☕ **Backend** | ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Maven](https://img.shields.io/badge/-Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) | ●●●●● |
-| 🦀 **Systems** | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) | ●●●○○ |
-| 🌐 **Frontend** | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ●●●○○ |
-| 🗄️ **Data** | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JDBC](https://img.shields.io/badge/-JDBC-4479A1?style=flat-square) | ●●●○○ |
-| ☁️ **DevOps** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) | ●●●○○ |
-| 🧠 **Problem Solving** | DSA · 1300+ problems · 100+ rated contests | ●●●●● |
+<img src="./assets/profile-terminal.svg" width="100%" alt="Terminal-style profile summary for Sakthivel, including KIT education, Litz Tech India internship, Java backend learning, and DSA practice" />
 
 </div>
 
-<br/>
+### Current Status
 
-## 🚀 Featured Builds
+*Snapshot from status.json · June 8, 2026*
 
-<table>
-<tr>
-<td width="50%" valign="top">
+![Practicing DSA problems](https://img.shields.io/badge/Focus-Practicing%20DSA-7F00FF?style=for-the-badge)
+![Learning Java backend development](https://img.shields.io/badge/Learning-Java%20Backend-3A47D5?style=for-the-badge)
+![Focused](https://img.shields.io/badge/Mood-Focused-00A9C7?style=for-the-badge)
 
-### 🧩 CommentBox API
-
-[Repository ↗](https://github.com/sakthivelvelmurugan)
-
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Java](https://img.shields.io/badge/-Java_17-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-AI-powered code documentation service built with Reactive Spring Boot. Generates comments for Java, Python, and C++ using LLMs, features BYOK key storage, and is deployed on Railway + Vercel.
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🖥️ AutoComment
-
-[Repository ↗](https://github.com/sakthivelvelmurugan)
-
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![JavaFX](https://img.shields.io/badge/-JavaFX-007396?style=flat-square)
-![JSON](https://img.shields.io/badge/-JSON-000000?style=flat-square&logo=json&logoColor=white)
-
-Desktop application that auto-generates structured source-code comments via LLM integration with a clean separation between UI, API service layer, and JSON parsing logic.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### ✅ TODO List Manager
-
-[Repository ↗](https://github.com/sakthivelvelmurugan)
-
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Swing](https://img.shields.io/badge/-Swing-007396?style=flat-square)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-CRUD-based task management system built using MVC architecture with MySQL persistence and efficient JDBC-based database operations.
-
-</td>
-
-<td width="50%" valign="top">
-
-<!-- Add another project here later -->
-
-</td>
-</tr>
-</table>
-<br/>
-
-## 🏆 Competitive Programming
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=About%20Me&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="About Me section banner" />
 
 <div align="center">
 
-### 1,300+ problems solved · 100+ rated contests
+<img src="./assets/about.svg" width="100%" alt="About Sakthivel: CSBS student at KIT, software engineering intern at Litz Tech India, builder of an AI-integrated Spring Boot API, and DSA practitioner" />
 
 </div>
 
-```text
-LeetCode      1669  █████████████████░░░
-CodeChef      1461  ███████████████░░░░░
-Codeforces     966  ██████████░░░░░░░░░░
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Tech%20Stack&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Tech Stack section banner" />
 
 <div align="center">
 
-🥇 **5th place** — STRUCTX DSA Hackathon &nbsp;|&nbsp; 🥉 **30th place** — CODEXTREME 24-Hour DSA Hackathon
+<img src="./assets/stack-orbit.svg" width="100%" alt="Sakthivel's technology stack: Java, Spring Boot, Rust, C, C++, Docker, MySQL, JavaScript, Git, and GitHub" />
+
+<img src="https://skillicons.dev/icons?i=java,spring,rust,cpp,c,js,html,css,mysql,docker,git,github,vscode&amp;theme=dark&amp;perline=10" alt="Java, Spring, Rust, C++, C, JavaScript, HTML, CSS, MySQL, Docker, Git, GitHub, and VS Code" />
 
 </div>
 
-<br/>
-
-## 📊 GitHub Analytics
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Under%20the%20Hood&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Under the Hood section banner" />
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sakthivelvelmurugan&show_icons=true&theme=dracula&hide_border=true&count_private=true&bg_color=282A36&title_color=FF79C6&text_color=F8F8F2&icon_color=BD93F9&ring_color=8BE9FD" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthivelvelmurugan&layout=compact&theme=dracula&hide_border=true&bg_color=282A36&title_color=FF79C6&text_color=F8F8F2" />
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=sakthivelvelmurugan&theme=dracula&hide_border=true&background=282A36&ring=BD93F9&fire=FF79C6&currStreakLabel=8BE9FD&sideLabels=F8F8F2" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sakthivelvelmurugan&theme=dracula&hide_border=true&bg_color=282A36&color=8BE9FD&line=BD93F9&point=FF79C6" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=sakthivelvelmurugan&theme=dracula&no-bg=true&column=4&margin-w=12&margin-h=12" />
+<img src="./assets/commentbox-flow.svg" width="100%" alt="Animated CommentBox API flow: Java, Python, or C++ source moves through a reactive Spring Boot service to an LLM and returns generated documentation; respects reduced-motion preferences. Deployed with Docker, Railway, and Vercel." />
 
 </div>
 
-<br/>
+### Featured Projects
 
-## 🎓 Certifications
+| Project | Description | Stack |
+|:---|:---|:---|
+| **CommentBox API** | Reactive Spring Boot service that uses an LLM to generate code documentation for Java, Python, and C++; includes BYOK key storage. | Spring Boot 3 · Java 17 · Docker · Railway · Vercel |
+| **AutoComment** | JavaFX desktop application for LLM-assisted structured source-code comments, with separate UI, API service, and JSON parsing layers. | Java · JavaFX · JSON |
+| **TODO List Manager** | CRUD task manager using MVC architecture, MySQL persistence, and JDBC database operations. | Java · Swing · MySQL · JDBC |
 
-<div align="center">
+Project links: [Sakthivel's GitHub repositories](https://github.com/sakthivelvelmurugan)
 
-| 🏅 Certificate | Issuer | Detail | Year |
-|:---|:---:|:---:|:---:|
-| Gold Elite — Programming in Java | NPTEL | Score 90% | 2025 |
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Experience%20%26%20Education&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Experience and Education section banner" />
+
+### Software Engineering Intern · Litz Tech India Pvt. Ltd.
+
+**May–June 2026 · Coimbatore, India**
+
+Worked on AI-integrated applications from backend implementation through containerization and deployment. Built CommentBox API, a reactive Spring Boot service for generating code documentation across Java, Python, and C++, deployed with Docker to Railway (backend) and Vercel (frontend).
+
+### Education
+
+**B.Tech in Computer Science & Business Systems** · Karpagam Institute of Technology (KIT)<br />
+Class of 2028 · **CGPA: 8.30**
+
+### Certifications
+
+| Certificate | Issuer | Result | Year |
+|:---|:---|:---|---:|
+| Gold Elite — Programming in Java | NPTEL | 90% | 2025 |
 | Fundamentals of Deep Learning | NVIDIA | — | 2026 |
 | C++ Programming Course | Microsoft · Coursera | — | 2025 |
 
-</div>
-
-<br/>
-
-## 📚 Currently Learning
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=GitHub%20Dashboard&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="GitHub Dashboard section banner" />
 
 <div align="center">
 
-| 🎯 Area | Why | Progress |
-|:---|:---|:---:|
-| **Rust systems tooling** | Building `Git Insights CLI` and `Dependency Scanner` to go beyond Rust fundamentals | ●●●○○ |
-| **Advanced DSA** | Pushing my Codeforces rating past the next milestone | ●●●●○ |
-| **Java backend at scale** | Deeper Spring Boot, resilience patterns, and deployment practices | ●●●●○ |
+<a href="https://github.com/sakthivelvelmurugan"><img height="180" src="https://github-readme-stats.vercel.app/api?username=sakthivelvelmurugan&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true&amp;rank_icon=github&amp;border_radius=14" alt="Sakthivel's GitHub statistics" /></a>
+<a href="https://github.com/sakthivelvelmurugan"><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthivelvelmurugan&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=14" alt="Most used languages in Sakthivel's GitHub repositories" /></a>
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=sakthivelvelmurugan&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=14" alt="Sakthivel's GitHub contribution streak" />
 
 </div>
 
-<br/>
+### Competitive Programming
 
-<details>
-<summary>💼 <b>Recruiter TL;DR — click to expand</b></summary>
-<br/>
+**1,300+ problems solved · 100+ rated contests**
 
-```text
-$ cat sakthivel.txt
+| Platform | Rating |
+|:---|---:|
+| LeetCode | 1669 |
+| CodeChef | 1461 |
+| Codeforces | 966 |
 
-B.Tech CSBS student, KIT, Class of 2028 | CGPA 8.30
-Shipped  AI-integrated Spring Boot app end-to-end during a
-Software Engineering internship at Litz Tech India
-Solved 1300+ DSA problems across LeetCode, CodeChef, Codeforces
-Core stack: Java, Spring Boot, REST APIs, MySQL, Docker
-Actively learning: Rust, distributed systems, advanced DSA
+**5th place** — STRUCTX DSA Hackathon · **30th place** — CODEXTREME 24-Hour DSA Hackathon
 
-Status: open to Software Engineering Internship roles
-```
-
-</details>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Contribution%20Activity&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Contribution Activity section banner" />
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakthivelvelmurugan/sakthivelvelmurugan/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakthivelvelmurugan/sakthivelvelmurugan/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/sakthivelvelmurugan/sakthivelvelmurugan/output/github-snake.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakthivelvelmurugan/sakthivelvelmurugan/output/github-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakthivelvelmurugan/sakthivelvelmurugan/output/github-snake.svg" />
+<img alt="Animated contribution grid snake for Sakthivel's GitHub profile" src="https://raw.githubusercontent.com/sakthivelvelmurugan/sakthivelvelmurugan/output/github-snake.svg" width="100%" />
 </picture>
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Currently%20Learning&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Currently Learning section banner" />
 
 <div align="center">
 
-> *"Every bug is just a feature that has not been documented yet — thankfully, I built a tool for that."*
+<img src="./assets/learning.svg" width="100%" alt="Sakthivel's current learning focus: Rust systems tools, advanced DSA, and Java backend development with Spring Boot" />
 
-<sub>⭐ from **sakthivelvelmurugan** — thanks for scrolling this far, now go check the code.</sub>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8BE9FD,50:FF79C6,100:BD93F9&height=100&section=footer" />
+- **Rust systems tooling:** developing a Git Insights CLI and Dependency Scanner
+- **Advanced DSA:** continuing competitive programming practice
+- **Java backend development:** Spring Boot, resilience patterns, and deployment practices
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Let's%20Connect&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Let's Connect section banner" />
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sakthivelvelmurugan/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Sakthivel on LinkedIn" /></a>
+<a href="mailto:kit24.28bcb044@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Sakthivel" /></a>
+<a href="https://codolio.com/profile/kit28csbs044"><img src="https://img.shields.io/badge/Codolio-DSA%20profile-3A47D5?style=for-the-badge" alt="View Sakthivel's Codolio profile" /></a>
+
+<br /><br />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=800&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;lines=Always+learning.+Always+building.;Thanks+for+visiting+my+profile%21" alt="Animated closing message: always learning, always building; thanks for visiting" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;height=120&amp;section=footer&amp;animation=twinkling" width="100%" alt="Purple, blue, and cyan footer wave" />
 
 </div>

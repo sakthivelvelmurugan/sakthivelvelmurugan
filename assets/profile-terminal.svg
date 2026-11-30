@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sakthivel profile terminal</title>
+  <desc id="desc">Profile summary with education, internship, and current learning focus.</desc>
+  <defs>
+    <linearGradient id="border" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7f00ff" />
+      <stop offset="1" stop-color="#00d2ff" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0" x2="1">
+      <stop offset="0" stop-color="#7f00ff" stop-opacity=".2" />
+      <stop offset="1" stop-color="#00d2ff" stop-opacity=".08" />
+    </linearGradient>
+  </defs>
+  <style>
+    .typed { clip-path: none; }
+    .cursor { opacity: 0; }
+    @keyframes type-line {
+      0%, 8% { clip-path: inset(0 100% 0 0); }
+      34%, 82% { clip-path: inset(0 0 0 0); }
+      100% { clip-path: inset(0 100% 0 0); }
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .typed { animation: type-line 7.5s steps(56, end) infinite; }
+      .typed-2 { animation-delay: .45s; }
+      .typed-3 { animation-delay: .9s; }
+      .typed-4 { animation-delay: 1.35s; }
+      .cursor { opacity: 1; animation: blink .9s steps(2, start) infinite; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .typed, .cursor { animation: none !important; }
+      .typed { clip-path: none !important; }
+      .cursor { display: none; }
+    }
+  </style>
+  <rect x="2" y="2" width="956" height="296" rx="18" fill="#0d1117" stroke="url(#border)" stroke-width="2" />
+  <path d="M3 20a17 17 0 0 1 17-17h920a17 17 0 0 1 17 17v38H3z" fill="#161b22" />
+  <circle cx="30" cy="30" r="7" fill="#ff5f56" />
+  <circle cx="54" cy="30" r="7" fill="#ffbd2e" />
+  <circle cx="78" cy="30" r="7" fill="#27c93f" />
+  <text x="480" y="35" text-anchor="middle" fill="#8b949e" font-family="Consolas,monospace" font-size="15">sakthivel@github: ~</text>
+  <rect x="28" y="76" width="904" height="190" rx="12" fill="url(#glow)" />
+  <text x="52" y="108" fill="#3ecf8e" font-family="Consolas,monospace" font-size="17">$ whoami</text>
+  <text class="typed typed-1" x="52" y="137" fill="#e6edf3" font-family="Consolas,monospace" font-size="16">Sakthivel V — Java &amp; Spring Boot developer | Rust learner</text>
+  <text x="52" y="173" fill="#3ecf8e" font-family="Consolas,monospace" font-size="17">$ cat profile.txt</text>
+  <text class="typed typed-2" x="52" y="202" fill="#8b949e" font-family="Consolas,monospace" font-size="15">B.Tech CSBS · KIT · Class of 2028 · CGPA 8.30</text>
+  <text class="typed typed-3" x="52" y="228" fill="#8b949e" font-family="Consolas,monospace" font-size="15">Software Engineering Intern · Litz Tech India</text>
+  <text class="typed typed-4" x="52" y="254" fill="#8b949e" font-family="Consolas,monospace" font-size="15">Practicing DSA · 1,300+ problems solved</text>
+  <rect class="cursor" x="410" y="241" width="8" height="17" rx="1" fill="#00d2ff" aria-hidden="true" />
+</svg>

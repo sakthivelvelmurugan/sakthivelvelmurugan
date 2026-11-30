@@ -38,7 +38,7 @@
 
 <img src="./assets/stack-orbit.svg" width="100%" alt="Sakthivel's technology stack: Java, Spring Boot, Rust, C, C++, Docker, MySQL, JavaScript, Git, and GitHub" />
 
-<img src="https://skillicons.dev/icons?i=java,spring,rust,cpp,c,js,html,css,mysql,docker,git,github,vscode&amp;theme=dark&amp;perline=10" alt="Java, Spring, Rust, C++, C, JavaScript, HTML, CSS, MySQL, Docker, Git, GitHub, and VS Code" />
+<img src="./assets/skill-logo-train.svg" width="100%" alt="A continuously looping train of Java, Spring, Rust, C++, C, JavaScript, HTML, CSS, MySQL, Docker, Git, GitHub, and VS Code logos; stationary when reduced motion is preferred" />
 
 </div>
 
@@ -60,7 +60,7 @@
 
 Project links: [Sakthivel's GitHub repositories](https://github.com/sakthivelvelmurugan)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Experience%20%26%20Education&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Experience and Education section banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Experience%20and%20Education&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Experience and Education section banner" />
 
 ### Software Engineering Intern · Litz Tech India Pvt. Ltd.
 

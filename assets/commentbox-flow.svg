@@ -1,38 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="245" viewBox="0 0 960 245" role="img" aria-labelledby="title desc">
-  <title id="title">CommentBox API flow</title>
-  <desc id="desc">Source code flows through a reactive Spring Boot service to an LLM and returns generated code documentation. Deployment uses Docker, Railway, and Vercel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Animated CommentBox API flow</title>
+  <desc id="desc">Java, Python, or C++ source moves through a reactive Spring Boot service to an LLM, which generates code documentation. A process panel reveals each step; Docker, Railway, and Vercel are shown below. Animation is disabled when reduced motion is preferred.</desc>
   <defs>
-    <linearGradient id="accent" x1="0" x2="1">
-      <stop offset="0" stop-color="#7f00ff" />
-      <stop offset="1" stop-color="#00d2ff" />
-    </linearGradient>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
       <path d="M0 0 8 4 0 8z" fill="#6f86ff" />
     </marker>
   </defs>
-  <rect width="960" height="245" rx="18" fill="#0d1117" />
-  <text x="34" y="38" fill="#e6edf3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">COMMENTBOX API</text>
-  <text x="926" y="38" text-anchor="end" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="13">AI-integrated code documentation</text>
-  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-    <rect x="32" y="68" width="188" height="92" rx="14" fill="#161b22" stroke="#7f00ff" />
-    <text x="126" y="105" fill="#c9a7ff" font-size="16" font-weight="700">Source code</text>
-    <text x="126" y="131" fill="#8b949e" font-size="14">Java · Python · C++</text>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; }
+    .mono { font-family: Consolas, "Courier New", monospace; }
+    .node { transform-box: fill-box; transform-origin: center; }
+    .flow-line { stroke-dasharray: 6 8; }
+    .pulse { opacity: 0; }
+    .code-line { opacity: 1; }
 
-    <rect x="272" y="68" width="188" height="92" rx="14" fill="#161b22" stroke="#3a47d5" />
-    <text x="366" y="105" fill="#a5b4fc" font-size="16" font-weight="700">Spring Boot</text>
-    <text x="366" y="131" fill="#8b949e" font-size="14">Reactive API</text>
-
-    <rect x="512" y="68" width="188" height="92" rx="14" fill="#161b22" stroke="#00d2ff" />
-    <text x="606" y="105" fill="#75e8ff" font-size="16" font-weight="700">LLM</text>
-    <text x="606" y="131" fill="#8b949e" font-size="14">Documentation generation</text>
-
-    <rect x="752" y="68" width="176" height="92" rx="14" fill="#161b22" stroke="#3ecf8e" />
-    <text x="840" y="105" fill="#3ecf8e" font-size="16" font-weight="700">Code docs</text>
-    <text x="840" y="131" fill="#8b949e" font-size="14">Generated comments</text>
+    @keyframes node-in {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes dash {
+      to { stroke-dashoffset: -28; }
+    }
+    @keyframes travel {
+      0% { opacity: 0; transform: translateX(0); }
+      12% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { opacity: 0; transform: translateX(40px); }
+    }
+    @keyframes reveal-line {
+      0%, 5% { opacity: 0; }
+      15%, 78% { opacity: 1; }
+      94%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .node { animation: node-in .55s ease-out both; }
+      .node-service { animation-delay: .18s; }
+      .node-llm { animation-delay: .36s; }
+      .node-output { animation-delay: .54s; }
+      .flow-line { animation: dash 2.2s linear infinite; }
+      .pulse { animation: travel 2.2s ease-in-out infinite; }
+      .pulse-2 { animation-delay: .52s; }
+      .pulse-3 { animation-delay: 1.04s; }
+      .code-line { animation: reveal-line 5.6s ease-in-out infinite; }
+      .code-line-2 { animation-delay: .5s; }
+      .code-line-3 { animation-delay: 1s; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .node, .flow-line, .pulse, .code-line {
+        animation: none !important;
+      }
+      .node, .code-line { opacity: 1 !important; transform: none !important; }
+      .pulse { display: none; }
+      .flow-line { stroke-dasharray: none; }
+    }
+  </style>
+  <rect width="960" height="360" rx="18" fill="#0d1117" />
+  <text x="34" y="34" fill="#e6edf3" font-size="18" font-weight="700">COMMENTBOX API</text>
+  <text x="926" y="34" text-anchor="end" fill="#8b949e" font-size="13">AI-integrated code documentation</text>
+  <g text-anchor="middle">
+    <g class="node node-source">
+      <rect x="32" y="58" width="188" height="82" rx="14" fill="#161b22" stroke="#7f00ff" />
+      <text x="126" y="91" fill="#c9a7ff" font-size="16" font-weight="700">Source code</text>
+      <text x="126" y="117" fill="#8b949e" font-size="14">Java · Python · C++</text>
+    </g>
+    <g class="node node-service">
+      <rect x="268" y="58" width="188" height="82" rx="14" fill="#161b22" stroke="#3a47d5" />
+      <text x="362" y="91" fill="#a5b4fc" font-size="16" font-weight="700">Spring Boot</text>
+      <text x="362" y="117" fill="#8b949e" font-size="14">Reactive API</text>
+    </g>
+    <g class="node node-llm">
+      <rect x="504" y="58" width="188" height="82" rx="14" fill="#161b22" stroke="#00d2ff" />
+      <text x="598" y="91" fill="#75e8ff" font-size="16" font-weight="700">LLM</text>
+      <text x="598" y="117" fill="#8b949e" font-size="14">Documentation generation</text>
+    </g>
+    <g class="node node-output">
+      <rect x="740" y="58" width="188" height="82" rx="14" fill="#161b22" stroke="#3ecf8e" />
+      <text x="834" y="91" fill="#3ecf8e" font-size="16" font-weight="700">Code docs</text>
+      <text x="834" y="117" fill="#8b949e" font-size="14">Generated comments</text>
+    </g>
   </g>
-  <g fill="none" stroke="#6f86ff" stroke-width="2" marker-end="url(#arrow)">
-    <path d="M224 114h40" /><path d="M464 114h40" /><path d="M704 114h40" />
+  <g fill="none" stroke="#6f86ff" stroke-width="2" marker-end="url(#arrow)" class="flow-line">
+    <path d="M224 99h40" /><path d="M460 99h40" /><path d="M696 99h40" />
   </g>
-  <rect x="32" y="187" width="896" height="36" rx="18" fill="#161b22" />
-  <text x="480" y="211" text-anchor="middle" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="14">Docker containerization · Railway backend · Vercel frontend</text>
+  <g fill="#e6edf3" aria-hidden="true">
+    <circle class="pulse pulse-1" cx="224" cy="99" r="4" />
+    <circle class="pulse pulse-2" cx="460" cy="99" r="4" />
+    <circle class="pulse pulse-3" cx="696" cy="99" r="4" />
+  </g>
+
+  <rect x="32" y="164" width="896" height="128" rx="14" fill="#111820" stroke="#30363d" />
+  <path d="M46 164h868a14 14 0 0 1 14 14v20H32v-20a14 14 0 0 1 14-14z" fill="#161b22" />
+  <circle cx="53" cy="179" r="4" fill="#ff5f56" />
+  <circle cx="69" cy="179" r="4" fill="#ffbd2e" />
+  <circle cx="85" cy="179" r="4" fill="#27c93f" />
+  <text x="480" y="183" text-anchor="middle" fill="#8b949e" font-size="12" class="mono">DOCUMENTATION FLOW</text>
+  <text x="55" y="222" fill="#3ecf8e" font-size="14" class="mono">input</text>
+  <text x="118" y="222" fill="#e6edf3" font-size="14" class="mono code-line code-line-1">Java · Python · C++ source</text>
+  <text x="55" y="248" fill="#3ecf8e" font-size="14" class="mono">service</text>
+  <text x="118" y="248" fill="#e6edf3" font-size="14" class="mono code-line code-line-2">Reactive Spring Boot API</text>
+  <text x="55" y="274" fill="#3ecf8e" font-size="14" class="mono">result</text>
+  <text x="118" y="274" fill="#e6edf3" font-size="14" class="mono code-line code-line-3">LLM-generated code documentation</text>
+
+  <rect x="32" y="310" width="896" height="32" rx="16" fill="#161b22" />
+  <text x="480" y="331" text-anchor="middle" fill="#8b949e" font-size="13">Docker containerization · Railway backend · Vercel frontend</text>
 </svg>

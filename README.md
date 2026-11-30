@@ -46,7 +46,7 @@
 
 <div align="center">
 
-<img src="./assets/commentbox-flow.svg" width="100%" alt="CommentBox API flow: source code is sent to a reactive Spring Boot service, which uses an LLM to generate documentation; the application uses Docker, Railway, and Vercel" />
+<img src="./assets/commentbox-flow.svg" width="100%" alt="Animated CommentBox API flow: Java, Python, or C++ source moves through a reactive Spring Boot service to an LLM and returns generated documentation; respects reduced-motion preferences. Deployed with Docker, Railway, and Vercel." />
 
 </div>
 

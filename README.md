@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=SAKTHIVEL%20V&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Java%20%7C%20Spring%20Boot%20%7C%20Rust%20%7C%20DSA&amp;descAlignY=62&amp;descSize=19&amp;animation=twinkling" width="100%" alt="Sakthivel V — Java and Spring Boot developer, Rust learner, and DSA practitioner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=SAKTHIVEL%20V&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Java%20%7C%20Spring%20Boot%20%7C%20AI%20Developer%20Tools%20%7C%20Data%20Projects&amp;descAlignY=62&amp;descSize=19&amp;animation=twinkling" width="100%" alt="Sakthivel V — Java and Spring Boot developer building AI developer tools and data projects" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=800&amp;color=00D2FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Welcome+to+my+GitHub+profile%21;Java+%26+Spring+Boot+developer;Building+AI-integrated+developer+tools;1300%2B+DSA+problems+solved;Always+learning.+Always+building." alt="Animated introduction: Java and Spring Boot developer, AI-integrated tools, 1,300+ DSA problems, always learning" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=800&amp;color=00D2FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Welcome+to+my+GitHub+profile%21;Java+%26+Spring+Boot+developer;Building+AI-powered+developer+tools;Competitive+programming+across+three+platforms;Always+learning.+Always+building." alt="Animated introduction: Java and Spring Boot developer building AI tools and practicing competitive programming" />
 
 <p>
 <a href="https://www.linkedin.com/in/sakthivelvelmurugan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Sakthivel on LinkedIn" /></a>
@@ -12,7 +12,7 @@
 <img src="https://komarev.com/ghpvc/?username=sakthivelvelmurugan&amp;style=for-the-badge&amp;color=7F00FF&amp;label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-<img src="./assets/profile-terminal.svg" width="100%" alt="Terminal-style profile summary for Sakthivel, including KIT education, Litz Tech India internship, Java backend learning, and DSA practice" />
+<img src="./assets/profile-terminal.svg" width="100%" alt="Terminal-style profile summary for Sakthivel, including KIT education, Litz Tech India internship, CGPA 8.26, and individual platform problem counts" />
 
 </div>
 
@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<img src="./assets/about.svg" width="100%" alt="About Sakthivel: CSBS student at KIT, software engineering intern at Litz Tech India, builder of an AI-integrated Spring Boot API, and DSA practitioner" />
+<img src="./assets/about.svg" width="100%" alt="About Sakthivel: CSBS student at KIT with CGPA 8.26, Java backend intern at Litz Tech India, and competitive programmer with platform-specific records" />
 
 </div>
 
@@ -36,9 +36,12 @@
 
 <div align="center">
 
-<img src="./assets/stack-orbit.svg" width="100%" alt="Sakthivel's technology stack: Java, Spring Boot, Rust, C, C++, Docker, MySQL, JavaScript, Git, and GitHub" />
+<img src="./assets/stack-orbit.svg" width="100%" alt="Sakthivel's resume-backed stack: Java, Spring Boot, C, C++, JavaScript, Python, MySQL, PostgreSQL, Docker, Git, and REST APIs" />
 
-<img src="./assets/skill-logo-train.svg" width="100%" alt="A continuously looping train of Java, Spring, Rust, C++, C, JavaScript, HTML, CSS, MySQL, Docker, Git, GitHub, and VS Code logos; stationary when reduced motion is preferred" />
+<img src="./assets/skill-logo-train.svg" width="100%" alt="A continuously looping train of Java, Spring, C++, C, JavaScript, MySQL, Docker, Git, GitHub, Python, React, TypeScript, PostgreSQL, Redis, and VS Code logos; stationary when reduced motion is preferred" />
+
+<p><strong>Core:</strong> Java, C, C++, JavaScript · Spring Boot, WebFlux, WebClient, Maven, JDBC, REST API design · MySQL · Docker, Railway, Vercel, OpenRouter · Git, GitHub, VS Code</p>
+<p><strong>Project technologies:</strong> Python, React, TypeScript, PostgreSQL, Redis, Streamlit, SQLite, scikit-learn, LightGBM, RapidFuzz, BM25S, Pandas, Apache Tika</p>
 
 </div>
 
@@ -54,9 +57,10 @@
 
 | Project | Description | Stack |
 |:---|:---|:---|
-| **CommentBox API** | Reactive Spring Boot service that uses an LLM to generate code documentation for Java, Python, and C++; includes BYOK key storage. | Spring Boot 3 · Java 17 · Docker · Railway · Vercel |
-| **AutoComment** | JavaFX desktop application for LLM-assisted structured source-code comments, with separate UI, API service, and JSON parsing layers. | Java · JavaFX · JSON |
-| **TODO List Manager** | CRUD task manager using MVC architecture, MySQL persistence, and JDBC database operations. | Java · Swing · MySQL · JDBC |
+| **RepoDNA** | Analyzes GitHub/GitLab repositories or ZIPs without executing code; maps dependencies and detects cycles, layer violations, and code complexity. | Java · Spring Boot · Python · React · TypeScript · PostgreSQL · Redis · Docker |
+| **CommentBox API** | Production AI code documentation for Java, Python, and C++; reactive REST API, split UI, client-side API keys, validation, and error handling. | Java 21 · Spring Boot 3.4.5 · WebFlux · WebClient · Maven · Apache Tika · OpenRouter (Gemini 2.5 Flash) |
+| **AI Expense Analyzer** | Imports CSVs, auto-categorizes spending, and provides dashboards, anomaly alerts, budgets, and forecasts validated with walk-forward testing. | Python · Streamlit · SQLite · scikit-learn |
+| **Entity Resolution Pipeline** | Matches about 1.73 million records from three sources; achieved Macro F0.5 of 0.56329. | Python · LightGBM · scikit-learn · RapidFuzz · BM25S · Pandas |
 
 Project links: [Sakthivel's GitHub repositories](https://github.com/sakthivelvelmurugan)
 
@@ -66,18 +70,20 @@ Project links: [Sakthivel's GitHub repositories](https://github.com/sakthivelvel
 
 **May–June 2026 · Coimbatore, India**
 
-Worked on AI-integrated applications from backend implementation through containerization and deployment. Built CommentBox API, a reactive Spring Boot service for generating code documentation across Java, Python, and C++, deployed with Docker to Railway (backend) and Vercel (frontend).
+Built and deployed the production CommentBox API using Java 21, Spring Boot 3.4.5, WebFlux/WebClient, Apache Tika, and OpenRouter (Gemini 2.5 Flash). The service generates documentation for Java, Python, and C++; Dockerized deployments run on Railway with the frontend on Vercel. Resolved cold starts with a scheduled health-check ping.
 
 ### Education
 
 **B.Tech in Computer Science & Business Systems** · Karpagam Institute of Technology (KIT)<br />
-Class of 2028 · **CGPA: 8.30**
+2024–2028 · **CGPA: 8.26**<br />
+Relevant coursework: DSA, Operating Systems, DBMS, OOP, Full Stack
 
 ### Certifications
 
 | Certificate | Issuer | Result | Year |
 |:---|:---|:---|---:|
 | Gold Elite — Programming in Java | NPTEL | 90% | 2025 |
+| Silver — Cloud Computing | NPTEL | 81% | 2026 |
 | Fundamentals of Deep Learning | NVIDIA | — | 2026 |
 | C++ Programming Course | Microsoft · Coursera | — | 2025 |
 
@@ -96,15 +102,20 @@ Class of 2028 · **CGPA: 8.30**
 
 ### Competitive Programming
 
-**1,300+ problems solved · 100+ rated contests**
+**150+ rated contests** · Counts below are platform-specific and may overlap.
 
-| Platform | Rating |
-|:---|---:|
-| LeetCode | 1669 |
-| CodeChef | 1461 |
-| Codeforces | 966 |
+| Platform | Problems / best rating | Other records |
+|:---|:---|:---|
+| LeetCode | 600+ solved · max rating 1814 | Top 7.89% · 4 badges · highest contest rank 1048 · global rank 69047 |
+| CodeChef | 960+ solved · max rating 1524 (2★) | Highest contest rank 472 (Starters 247 Div. 3) · global rank 22219 |
+| Codeforces | 37 solved · max rating 1045 | Highest contest rank 3480 (Round 1116 Div. 2) |
 
-**5th place** — STRUCTX DSA Hackathon · **30th place** — CODEXTREME 24-Hour DSA Hackathon
+### Achievements
+
+- **1st place** — RRR-CODING CONTEST-INTELLINA 2026, CIT
+- **5th of 150+** — STRUCTX DSA Hackathon
+- **30th of 200+** — CODEXTREME 24-Hour DSA Hackathon
+- **1219th place** — Amazon ML Challenge 2026 · Macro F0.5: 0.56329
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Contribution%20Activity&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Contribution Activity section banner" />
 
@@ -122,13 +133,13 @@ Class of 2028 · **CGPA: 8.30**
 
 <div align="center">
 
-<img src="./assets/learning.svg" width="100%" alt="Sakthivel's current learning focus: Rust systems tools, advanced DSA, and Java backend development with Spring Boot" />
+<img src="./assets/learning.svg" width="100%" alt="Sakthivel's resume-backed focus: competitive programming, Java backend development, and data and machine-learning projects" />
 
 </div>
 
-- **Rust systems tooling:** developing a Git Insights CLI and Dependency Scanner
-- **Advanced DSA:** continuing competitive programming practice
-- **Java backend development:** Spring Boot, resilience patterns, and deployment practices
+- **Current focus:** DSA practice and Java backend development
+- **Relevant coursework:** DSA, Operating Systems, DBMS, OOP, and Full Stack
+- **Applied in projects:** React/TypeScript, PostgreSQL, Redis, Streamlit, and machine-learning pipelines
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:7F00FF,50:3A47D5,100:00D2FF&amp;text=Let's%20Connect&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=fadeIn" width="100%" alt="Let's Connect section banner" />
 

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="245" viewBox="0 0 960 245" role="img" aria-labelledby="title desc">
+  <title id="title">CommentBox API flow</title>
+  <desc id="desc">Source code flows through a reactive Spring Boot service to an LLM and returns generated code documentation. Deployment uses Docker, Railway, and Vercel.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#7f00ff" />
+      <stop offset="1" stop-color="#00d2ff" />
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8z" fill="#6f86ff" />
+    </marker>
+  </defs>
+  <rect width="960" height="245" rx="18" fill="#0d1117" />
+  <text x="34" y="38" fill="#e6edf3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">COMMENTBOX API</text>
+  <text x="926" y="38" text-anchor="end" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="13">AI-integrated code documentation</text>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <rect x="32" y="68" width="188" height="92" rx="14" fill="#161b22" stroke="#7f00ff" />
+    <text x="126" y="105" fill="#c9a7ff" font-size="16" font-weight="700">Source code</text>
+    <text x="126" y="131" fill="#8b949e" font-size="14">Java · Python · C++</text>
+
+    <rect x="272" y="68" width="188" height="92" rx="14" fill="#161b22" stroke="#3a47d5" />
+    <text x="366" y="105" fill="#a5b4fc" font-size="16" font-weight="700">Spring Boot</text>
+    <text x="366" y="131" fill="#8b949e" font-size="14">Reactive API</text>
+
+    <rect x="512" y="68" width="188" height="92" rx="14" fill="#161b22" stroke="#00d2ff" />
+    <text x="606" y="105" fill="#75e8ff" font-size="16" font-weight="700">LLM</text>
+    <text x="606" y="131" fill="#8b949e" font-size="14">Documentation generation</text>
+
+    <rect x="752" y="68" width="176" height="92" rx="14" fill="#161b22" stroke="#3ecf8e" />
+    <text x="840" y="105" fill="#3ecf8e" font-size="16" font-weight="700">Code docs</text>
+    <text x="840" y="131" fill="#8b949e" font-size="14">Generated comments</text>
+  </g>
+  <g fill="none" stroke="#6f86ff" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M224 114h40" /><path d="M464 114h40" /><path d="M704 114h40" />
+  </g>
+  <rect x="32" y="187" width="896" height="36" rx="18" fill="#161b22" />
+  <text x="480" y="211" text-anchor="middle" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="14">Docker containerization · Railway backend · Vercel frontend</text>
+</svg>

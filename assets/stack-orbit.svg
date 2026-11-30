@@ -11,11 +11,39 @@
       <stop offset="1" stop-color="#00d2ff" stop-opacity=".6" />
     </linearGradient>
   </defs>
+  <style>
+    .ring { stroke-dasharray: 5 9; }
+    .core { transform-box: fill-box; transform-origin: center; }
+    .orbit-marker {
+      transform-box: view-box;
+      transform-origin: 50% 50%;
+    }
+    @keyframes orbit {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes core-pulse {
+      50% { transform: scale(1.035); }
+    }
+    @keyframes orbit-dash {
+      to { stroke-dashoffset: -28; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .orbit-marker { animation: orbit 24s linear infinite; }
+      .orbit-marker-slow { animation-duration: 36s; animation-direction: reverse; }
+      .core { animation: core-pulse 4.8s ease-in-out infinite; }
+      .ring { animation: orbit-dash 10s linear infinite; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-marker, .core, .ring { animation: none !important; }
+      .core { transform: none !important; }
+      .ring { stroke-dasharray: none; }
+    }
+  </style>
   <rect width="960" height="350" rx="18" fill="#0d1117" />
-  <ellipse cx="480" cy="174" rx="220" ry="118" fill="none" stroke="#30363d" stroke-dasharray="5 9" />
-  <ellipse cx="480" cy="174" rx="365" ry="142" fill="none" stroke="#30363d" stroke-dasharray="5 9" />
+  <ellipse class="ring" cx="480" cy="174" rx="220" ry="118" fill="none" stroke="#30363d" />
+  <ellipse class="ring" cx="480" cy="174" rx="365" ry="142" fill="none" stroke="#30363d" />
   <path d="M275 174h410M480 34v280" stroke="#21262d" />
-  <circle cx="480" cy="174" r="66" fill="url(#center)" />
+  <circle class="core" cx="480" cy="174" r="66" fill="url(#center)" />
   <text x="480" y="169" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">SAKTHIVEL</text>
   <text x="480" y="194" text-anchor="middle" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="13">TECH STACK</text>
   <g font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">
@@ -30,5 +58,12 @@
     <circle cx="325" cy="114" r="4" /><circle cx="634" cy="114" r="4" />
     <circle cx="315" cy="231" r="4" /><circle cx="643" cy="231" r="4" />
     <circle cx="480" cy="75" r="4" /><circle cx="480" cy="274" r="4" />
+  </g>
+  <g class="orbit-marker" aria-hidden="true">
+    <circle cx="480" cy="32" r="5" fill="#00d2ff" />
+    <circle cx="480" cy="32" r="10" fill="none" stroke="#00d2ff" stroke-opacity=".45" />
+  </g>
+  <g class="orbit-marker orbit-marker-slow" aria-hidden="true">
+    <circle cx="480" cy="56" r="3" fill="#c9a7ff" />
   </g>
 </svg>

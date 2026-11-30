@@ -7,17 +7,46 @@
       <stop offset="1" stop-color="#00d2ff" />
     </linearGradient>
   </defs>
+  <style>
+    .step { transform-box: fill-box; transform-origin: center; }
+    .path-dash { stroke-dasharray: 12 18; }
+    @keyframes step-in {
+      from { opacity: 0; transform: translateY(7px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes path-flow {
+      to { stroke-dashoffset: -60; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .step { animation: step-in .6s ease-out both; }
+      .step-dsa { animation-delay: .2s; }
+      .step-backend { animation-delay: .4s; }
+      .path-dash { animation: path-flow 7s linear infinite; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .step, .path-dash { animation: none !important; }
+      .step { opacity: 1 !important; transform: none !important; }
+      .path-dash { stroke-dasharray: none; }
+    }
+  </style>
   <rect width="960" height="190" rx="18" fill="#0d1117" />
   <g font-family="Segoe UI,Arial,sans-serif">
     <path d="M74 63h810" stroke="url(#line)" stroke-width="3" />
+    <path class="path-dash" d="M74 63h810" stroke="#75e8ff" stroke-width="2" opacity=".8" />
+    <g class="step step-rust">
     <circle cx="160" cy="63" r="10" fill="#7f00ff" />
-    <circle cx="480" cy="63" r="10" fill="#3a47d5" />
-    <circle cx="800" cy="63" r="10" fill="#00d2ff" />
     <text x="160" y="105" text-anchor="middle" fill="#e6edf3" font-size="17" font-weight="700">Rust systems tooling</text>
     <text x="160" y="132" text-anchor="middle" fill="#8b949e" font-size="14">Git Insights CLI · Dependency Scanner</text>
+    </g>
+    <g class="step step-dsa">
+    <circle cx="480" cy="63" r="10" fill="#3a47d5" />
     <text x="480" y="105" text-anchor="middle" fill="#e6edf3" font-size="17" font-weight="700">Advanced DSA</text>
     <text x="480" y="132" text-anchor="middle" fill="#8b949e" font-size="14">Problem-solving practice</text>
+    </g>
+    <g class="step step-backend">
+    <circle cx="800" cy="63" r="10" fill="#00d2ff" />
     <text x="800" y="105" text-anchor="middle" fill="#e6edf3" font-size="17" font-weight="700">Java backend development</text>
     <text x="800" y="132" text-anchor="middle" fill="#8b949e" font-size="14">Spring Boot · resilience · deployment</text>
+    </g>
   </g>
 </svg>

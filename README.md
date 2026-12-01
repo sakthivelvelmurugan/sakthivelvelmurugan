@@ -91,7 +91,9 @@ Relevant coursework: DSA, Operating Systems, DBMS, OOP, Full Stack
 
 <div align="center">
 
-<a href="https://github.com/sakthivelvelmurugan"><img height="180" src="https://github-readme-stats.vercel.app/api?username=sakthivelvelmurugan&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true&amp;rank_icon=github&amp;border_radius=14" alt="Sakthivel's GitHub statistics" /></a>
+<a href="https://github.com/sakthivelvelmurugan">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=sakthivelvelmurugan&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;border_radius=14" alt="Sakthivel's GitHub statistics" />
+</a>
 <a href="https://github.com/sakthivelvelmurugan"><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthivelvelmurugan&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=14" alt="Most used languages in Sakthivel's GitHub repositories" /></a>
 
 <br />

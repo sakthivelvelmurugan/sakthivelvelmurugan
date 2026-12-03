@@ -74,7 +74,7 @@ Built and deployed the production CommentBox API using Java 21, Spring Boot 3.4.
 
 ### Education
 
-**B.Tech in Computer Science & Business Systems** · Karpagam Institute of Technology (KIT)<br />
+**B.Tech in Computer Science & Business Systems** · KalaignarKarunanidhi institute of technology (KIT)<br />
 2024–2028 · **CGPA: 8.26**<br />
 Relevant coursework: DSA, Operating Systems, DBMS, OOP, Full Stack
 

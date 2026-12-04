@@ -6,9 +6,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sakthivelvelmurugan/"><b>LinkedIn</b></a> &nbsp;&nbsp;
-  <a href="mailto:kit24.28bcb044@gmail.com"><b>Email</b></a> &nbsp;&nbsp;
-  <a href="https://codolio.com/profile/kit28csbs044"><b>Codolio</b></a>
+  <a href="https://www.linkedin.com/in/sakthivelvelmurugan/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img src="./assets/link-linkedin-light.svg" width="110" alt="LinkedIn"></picture></a>
+  <a href="mailto:kit24.28bcb044@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img src="./assets/link-email-light.svg" width="110" alt="Email"></picture></a>
+  <a href="https://codolio.com/profile/kit28csbs044"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-codolio-dark.svg"><img src="./assets/link-codolio-light.svg" width="110" alt="Codolio"></picture></a>
 </p>
 
 <picture>
@@ -18,41 +18,13 @@
   <img src="./assets/h-built-light.svg" width="100%" alt="Things I've built">
 </picture>
 
-<a href="https://github.com/sakthivelvelmurugan/Repo-DNA">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/p-repodna-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/p-repodna-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-repodna-dark.svg">
-  <img src="./assets/p-repodna-light.svg" width="100%" alt="RepoDNA: Point it at a GitHub or GitLab repo, or a ZIP. It maps dependencies, flags circular references, layer violations and complexity hotspots, then scores the architecture and code quality. Built with Java, Spring Boot, Python, React, TypeScript, PostgreSQL, Redis, Docker.">
-</picture>
-</a>
+<a href="https://github.com/sakthivelvelmurugan/Repo-DNA"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/p-repodna-dark-narrow.svg"><source media="(max-width: 600px)" srcset="./assets/p-repodna-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/p-repodna-dark.svg"><img src="./assets/p-repodna-light.svg" width="100%" alt="RepoDNA: Point it at a GitHub or GitLab repo, or a ZIP. It maps dependencies, flags circular references, layer violations and complexity hotspots, then scores the architecture and code quality. Built with Java, Spring Boot, Python, React, TypeScript, PostgreSQL, Redis, Docker."></picture></a>
 
-<a href="https://github.com/sakthivelvelmurugan/COMMENT-BOX">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/p-commentbox-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/p-commentbox-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-commentbox-dark.svg">
-  <img src="./assets/p-commentbox-light.svg" width="100%" alt="CommentBox: Paste Java, Python or C++ and get documented code back. A reactive REST API with a split-panel web UI. Your API key is never stored on the server. Built with Java 21, Spring Boot 3.4.5, WebFlux, Apache Tika, OpenRouter (Gemini 2.5 Flash).">
-</picture>
-</a>
+<a href="https://github.com/sakthivelvelmurugan/COMMENT-BOX"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/p-commentbox-dark-narrow.svg"><source media="(max-width: 600px)" srcset="./assets/p-commentbox-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/p-commentbox-dark.svg"><img src="./assets/p-commentbox-light.svg" width="100%" alt="CommentBox: Paste Java, Python or C++ and get documented code back. A reactive REST API with a split-panel web UI. Your API key is never stored on the server. Built with Java 21, Spring Boot 3.4.5, WebFlux, Apache Tika, OpenRouter (Gemini 2.5 Flash)."></picture></a>
 
-<a href="https://github.com/sakthivelvelmurugan/ai-expense-analyzer">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/p-expense-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/p-expense-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-expense-dark.svg">
-  <img src="./assets/p-expense-light.svg" width="100%" alt="AI Expense Analyzer: Import a CSV and get automatic categories, an interactive dashboard, anomaly alerts, budget suggestions and forecasts checked with walk-forward validation. Built with Python, Streamlit, SQLite, scikit-learn.">
-</picture>
-</a>
+<a href="https://github.com/sakthivelvelmurugan/ai-expense-analyzer"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/p-expense-dark-narrow.svg"><source media="(max-width: 600px)" srcset="./assets/p-expense-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/p-expense-dark.svg"><img src="./assets/p-expense-light.svg" width="100%" alt="AI Expense Analyzer: Import a CSV and get automatic categories, an interactive dashboard, anomaly alerts, budget suggestions and forecasts checked with walk-forward validation. Built with Python, Streamlit, SQLite, scikit-learn."></picture></a>
 
-<a href="https://github.com/sakthivelvelmurugan/amazon-ml-entity-resolution">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/p-entity-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/p-entity-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-entity-dark.svg">
-  <img src="./assets/p-entity-light.svg" width="100%" alt="Entity Resolution: Matched business records across three sources for the Amazon ML Challenge 2026. Validation Macro F0.5 of 0.563, ranked 1219th. Built with Python, LightGBM, RapidFuzz, BM25S, Pandas.">
-</picture>
-</a>
+<a href="https://github.com/sakthivelvelmurugan/amazon-ml-entity-resolution"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/p-entity-dark-narrow.svg"><source media="(max-width: 600px)" srcset="./assets/p-entity-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/p-entity-dark.svg"><img src="./assets/p-entity-light.svg" width="100%" alt="Entity Resolution: Matched business records across three sources for the Amazon ML Challenge 2026. Validation Macro F0.5 of 0.563, ranked 1219th. Built with Python, LightGBM, RapidFuzz, BM25S, Pandas."></picture></a>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/h-worked-dark-narrow.svg">
@@ -126,4 +98,4 @@ Over 150 rated contests so far. A few I'm happy about:
   <img src="./assets/education-light.svg" width="100%" alt="B.Tech Computer Science and Business Systems, KIT Coimbatore, 2024 to 2028, CGPA 8.26. Certificates: Programming in Java, NPTEL Gold Elite, 2025 90%; Cloud Computing, NPTEL Silver Elite, 2026 81%; Fundamentals of Deep Learning, NVIDIA, 2026; C++ Programming, Microsoft on Coursera, 2025">
 </picture>
 
-<p align="center">If you're hiring interns who like backend work, <a href="mailto:kit24.28bcb044@gmail.com">say hello</a>.</p>
+<a href="mailto:kit24.28bcb044@gmail.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hello-dark-narrow.svg"><source media="(max-width: 600px)" srcset="./assets/hello-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hello-dark.svg"><img src="./assets/hello-light.svg" width="100%" alt="Hiring interns who like backend work? Say hello by email."></picture></a>

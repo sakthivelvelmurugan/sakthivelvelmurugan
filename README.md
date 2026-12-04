@@ -56,8 +56,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/wins-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="./assets/wins-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wins-dark.svg">
-  <img src="./assets/wins-light.svg" width="100%" alt="Over 150 rated contests so far. 1st place, RRR Coding Contest, INTELLINA 2026 at CIT. 5th of 150+ in the STRUCTX DSA Hackathon. 30th of 200+ in CODEXTREME, a 24-hour DSA hackathon.">
-</picture>
+  
 Over 150 rated contests so far. A few I'm happy about:
 
 - 🥇 **1st place**, RRR Coding Contest, INTELLINA 2026 at CIT
